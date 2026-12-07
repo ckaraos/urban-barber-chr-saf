@@ -1,31 +1,169 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="The Urban Barber - Een moderne barbershop met karakter en vakmanschap.">
+    <title>The Urban Barber | Home</title>
     <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
-    <di class="root">
-        <div class="top-bar">
-            <div class="left">Welkom</div>
-            <div class="middle">Urban Barber</div>
-            <div class="right">
-                <button>settings</button>
-                <button>home</button>
+    <div class="root">
+
+        <!-- Header en navigatie -->
+        <header class="top-bar">
+
+            <a href="index.html" class="logo">
+                THE URBAN BARBER
+            </a>
+
+            <nav class="navigation">
+                <a href="index.html" class="active">Home</a>
+                <a href="diensten.html">Diensten en prijzen</a>
+                <a href="barbers.html">Meet the Barbers</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="afspraak.html" class="button">
+                Maak een afspraak
+            </a>
+
+        </header>
+
+        <!-- Hoofdinhoud -->
+        <main>
+
+            <!-- Hero sectie -->
+            <section class="hero">
+
+                <div class="hero-content">
+                    <p class="subtitle">WELKOM BIJ THE URBAN BARBER</p>
+
+                    <h1>Jouw stijl.<br>Ons vakmanschap.</h1>
+
+                    <p>
+                        Een moderne barbershop waar vakmanschap,
+                        persoonlijke aandacht en een goede sfeer
+                        samenkomen.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="afspraak.html" class="button">
+                            Maak een afspraak
+                        </a>
+
+                        <a href="diensten.html" class="button-outline">
+                            Bekijk behandelingen
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="Assets/barbershop.jpg"
+                         alt="The Urban Barber barbershop">
+                </div>
+
+            </section>
+
+            <!-- Sfeerimpressie -->
+            <section class="atmosphere">
+
+                <p class="subtitle">ONZE SFEER</p>
+                <h2>Stap binnen bij The Urban Barber</h2>
+
+                <div class="gallery">
+
+                    <img src="Assets/interieur.jpg"
+                         alt="Interieur van The Urban Barber"
+                         loading="lazy">
+
+                    <img src="Assets/behandeling.jpg"
+                         alt="Barber tijdens een behandeling"
+                         loading="lazy">
+
+                    <img src="Assets/details.jpg"
+                         alt="Materialen en accessoires van de barbershop"
+                         loading="lazy">
+
+                </div>
+
+            </section>
+
+            <!-- Informatie -->
+            <section class="information">
+
+                <div class="info-card">
+                    <h3>Behandelingen</h3>
+                    <p>Ontdek onze diensten en bijbehorende prijzen.</p>
+                    <a href="diensten.html">Bekijk behandelingen →</a>
+                </div>
+
+                <div class="info-card">
+                    <h3>Meet the Barbers</h3>
+                    <p>Maak kennis met de mensen achter jouw look.</p>
+                    <a href="barbers.html">Leer ons kennen →</a>
+                </div>
+
+                <div class="info-card">
+                    <h3>Contact</h3>
+                    <p>Heb je een vraag? Neem gerust contact met ons op.</p>
+                    <a href="contact.html">Neem contact op →</a>
+                </div>
+
+            </section>
+
+            <!-- Afspraak en openingstijden -->
+            <section class="opening-section">
+
+                <div class="appointment">
+                    <p class="subtitle">PLAN JE BEZOEK</p>
+
+                    <h2>Tijd voor een frisse look?</h2>
+
+                    <p>Maak eenvoudig een afspraak bij The Urban Barber.</p>
+
+                    <a href="afspraak.html" class="button">
+                        Maak een afspraak
+                    </a>
+                </div>
+
+                <div class="opening-hours">
+                    <h2>Openingstijden</h2>
+
+                    <div><span>Maandag</span><span>N.t.b.</span></div>
+                    <div><span>Dinsdag</span><span>N.t.b.</span></div>
+                    <div><span>Woensdag</span><span>N.t.b.</span></div>
+                    <div><span>Donderdag</span><span>N.t.b.</span></div>
+                    <div><span>Vrijdag</span><span>N.t.b.</span></div>
+                    <div><span>Zaterdag</span><span>N.t.b.</span></div>
+                    <div><span>Zondag</span><span>N.t.b.</span></div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="under-bar">
+
+            <div>
+                <h3>THE URBAN BARBER</h3>
+                <p>Jouw stijl. Ons vakmanschap.</p>
             </div>
-        </div>
 
-        <div class="main">
-            <div class="side-bar"></div>
-            <div class="middle"></div>
-        </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="diensten.html">Diensten</a>
+                <a href="barbers.html">Ons team</a>
+                <a href="contact.html">Contact</a>
+            </div>
 
-        <div class="under-bar">
-            Onder
-        </div>
+            <p>&copy; 2026 The Urban Barber</p>
+
+        </footer>
+
     </div>
-    
 </body>
 </html>
