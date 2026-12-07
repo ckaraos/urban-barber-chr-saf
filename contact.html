@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Neem contact op met The Urban Barber voor vragen en informatie.">
+    <title>The Urban Barber | Contact</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="root">
+
+        <!-- Header en navigatie -->
+        <header class="top-bar">
+
+            <a href="index.html" class="logo">
+                THE URBAN BARBER
+            </a>
+
+            <nav class="navigation">
+                <a href="index.html">Home</a>
+                <a href="diensten.html">Diensten en prijzen</a>
+                <a href="barbers.html">Meet the Barbers</a>
+                <a href="contact.html" class="active"
+                   aria-current="page">Contact</a>
+            </nav>
+
+            <a href="afspraak.html" class="button">
+                Maak een afspraak
+            </a>
+
+        </header>
+
+        <main>
+
+            <!-- Introductie -->
+            <section class="page-hero">
+
+                <p class="subtitle">WIJ HELPEN JE GRAAG</p>
+
+                <h1>Contact</h1>
+
+                <p>
+                    Heb je een vraag? Neem gerust
+                    contact met ons op.
+                </p>
+
+            </section>
+
+            <!-- Contactgegevens en formulier -->
+            <section class="contact-section">
+
+                <div class="contact-grid">
+
+                    <!-- Contactgegevens -->
+                    <div class="contact-info">
+
+                        <h2>Contactgegevens</h2>
+
+                        <p>
+                            Heb je vragen over onze behandelingen,
+                            prijzen of afspraken? Wij helpen je graag.
+                        </p>
+
+                        <div class="contact-item">
+                            <h3>Adres</h3>
+                            <p>Nog niet bekend</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>Telefoonnummer</h3>
+                            <p>Nog niet bekend</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>E-mailadres</h3>
+                            <p>Nog niet bekend</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>Openingstijden</h3>
+
+                            <table class="opening-table">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">Maandag</th>
+                                        <td>N.t.b.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Dinsdag</th>
+                                        <td>N.t.b.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Woensdag</th>
+                                        <td>N.t.b.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Donderdag</th>
+                                        <td>N.t.b.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Vrijdag</th>
+                                        <td>N.t.b.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Zaterdag</th>
+                                        <td>N.t.b.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Zondag</th>
+                                        <td>N.t.b.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Contactformulier -->
+                    <div class="form-panel">
+
+                        <h2>Stuur ons een bericht</h2>
+
+                        <p>
+                            Vul het onderstaande formulier in.
+                        </p>
+
+                        <form id="contact-form" class="website-form">
+
+                            <div class="form-group">
+                                <label for="naam">Naam</label>
+
+                                <input type="text"
+                                       id="naam"
+                                       name="naam"
+                                       placeholder="Jouw naam"
+                                       autocomplete="name"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">E-mailadres</label>
+
+                                <input type="email"
+                                       id="email"
+                                       name="email"
+                                       placeholder="Jouw e-mailadres"
+                                       autocomplete="email"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="onderwerp">Onderwerp</label>
+
+                                <input type="text"
+                                       id="onderwerp"
+                                       name="onderwerp"
+                                       placeholder="Onderwerp van je bericht"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bericht">Bericht</label>
+
+                                <textarea id="bericht"
+                                          name="bericht"
+                                          rows="6"
+                                          placeholder="Schrijf hier jouw bericht"
+                                          required></textarea>
+                            </div>
+
+                            <button type="submit" class="button">
+                                Verstuur bericht
+                            </button>
+
+                            <p id="contact-feedback"
+                               class="form-feedback"
+                               role="status"></p>
+
+                            <p class="form-note">
+                                Dit is een demonstratieformulier.
+                                Berichten worden nog niet verzonden.
+                            </p>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Afspraak banner -->
+            <section class="booking-banner">
+
+                <p class="subtitle">PLAN JE BEZOEK</p>
+
+                <h2>Direct een afspraak maken?</h2>
+
+                <p>
+                    Kies jouw behandeling en gewenste datum.
+                </p>
+
+                <a href="afspraak.html" class="button">
+                    Maak een afspraak
+                </a>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="under-bar">
+
+            <div>
+                <h3>THE URBAN BARBER</h3>
+                <p>Jouw stijl. Ons vakmanschap.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="diensten.html">Diensten</a>
+                <a href="barbers.html">Ons team</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p>&copy; 2026 The Urban Barber</p>
+
+        </footer>
+
+    </div>
+
+    <script>
+        const contactForm = document.getElementById("contact-form");
+
+        contactForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("contact-feedback").textContent =
+                "Het formulier is correct ingevuld. Dit is een test; er is geen bericht verzonden.";
+        });
+    </script>
+
+</body>
+</html>

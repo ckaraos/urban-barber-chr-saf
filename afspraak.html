@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plan jouw volgende behandeling bij The Urban Barber.">
+    <title>The Urban Barber | Maak een afspraak</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="root">
+
+        <!-- Header en navigatie -->
+        <header class="top-bar">
+
+            <a href="index.html" class="logo">
+                THE URBAN BARBER
+            </a>
+
+            <nav class="navigation">
+                <a href="index.html">Home</a>
+                <a href="diensten.html">Diensten en prijzen</a>
+                <a href="barbers.html">Meet the Barbers</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="afspraak.html" class="button"
+               aria-current="page">
+                Maak een afspraak
+            </a>
+
+        </header>
+
+        <main>
+
+            <!-- Introductie -->
+            <section class="page-hero">
+
+                <p class="subtitle">RESERVEER JOUW MOMENT</p>
+
+                <h1>Maak een afspraak</h1>
+
+                <p>
+                    Jouw volgende frisse look begint hier.
+                    Kies jouw behandeling en gewenste moment.
+                </p>
+
+            </section>
+
+            <!-- Afspraakformulier -->
+            <section class="appointment-section">
+
+                <div class="form-panel appointment-panel">
+
+                    <h2>Plan jouw bezoek</h2>
+
+                    <p>
+                        Vul jouw gegevens in en selecteer
+                        de gewenste behandeling.
+                    </p>
+
+                    <form id="appointment-form" class="website-form">
+
+                        <!-- Persoonlijke gegevens -->
+                        <h3>Persoonlijke gegevens</h3>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="voornaam">Voornaam</label>
+
+                                <input type="text"
+                                       id="voornaam"
+                                       name="voornaam"
+                                       autocomplete="given-name"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="achternaam">Achternaam</label>
+
+                                <input type="text"
+                                       id="achternaam"
+                                       name="achternaam"
+                                       autocomplete="family-name"
+                                       required>
+                            </div>
+
+                        </div>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="email">E-mailadres</label>
+
+                                <input type="email"
+                                       id="email"
+                                       name="email"
+                                       autocomplete="email"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telefoon">Telefoonnummer</label>
+
+                                <input type="tel"
+                                       id="telefoon"
+                                       name="telefoon"
+                                       autocomplete="tel"
+                                       required>
+                            </div>
+
+                        </div>
+
+                        <!-- Behandeling -->
+                        <h3>Jouw behandeling</h3>
+
+                        <div class="form-group">
+
+                            <label for="behandeling">
+                                Kies een behandeling
+                            </label>
+
+                            <select id="behandeling"
+                                    name="behandeling"
+                                    required>
+
+                                <option value="" disabled selected>
+                                    Selecteer een behandeling
+                                </option>
+
+                                <option value="classic-haircut">
+                                    Classic Haircut - € 25,00
+                                </option>
+
+                                <option value="skin-fade">
+                                    Skin Fade - € 30,00
+                                </option>
+
+                                <option value="beard-trim">
+                                    Beard Trim - € 15,00
+                                </option>
+
+                                <option value="haircut-beard">
+                                    Haircut &amp; Beard - € 40,00
+                                </option>
+
+                                <option value="kids-haircut">
+                                    Kids Haircut - € 20,00
+                                </option>
+
+                                <option value="hot-towel-shave">
+                                    Hot Towel Shave - € 25,00
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- Barber selecteren -->
+                        <div class="form-group">
+
+                            <label for="barber">Kies een barber</label>
+
+                            <select id="barber"
+                                    name="barber"
+                                    required>
+
+                                <option value="" disabled selected>
+                                    Selecteer een barber
+                                </option>
+
+                                <option value="barber1">
+                                    Barber 1 - Senior Barber
+                                </option>
+
+                                <option value="barber2">
+                                    Barber 2 - Fade Specialist
+                                </option>
+
+                                <option value="barber3">
+                                    Barber 3 - Beard Specialist
+                                </option>
+
+                                <option value="geen-voorkeur">
+                                    Geen voorkeur
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- Datum en tijd -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="datum">
+                                    Gewenste datum
+                                </label>
+
+                                <input type="date"
+                                       id="datum"
+                                       name="datum"
+                                       required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="tijd">
+                                    Gewenste tijd
+                                </label>
+
+                                <input type="time"
+                                       id="tijd"
+                                       name="tijd"
+                                       required>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Opmerkingen -->
+                        <div class="form-group">
+
+                            <label for="opmerkingen">
+                                Opmerkingen (optioneel)
+                            </label>
+
+                            <textarea id="opmerkingen"
+                                      name="opmerkingen"
+                                      rows="4"
+                                      placeholder="Heb je specifieke wensen?"></textarea>
+
+                        </div>
+
+                        <button type="submit" class="button">
+                            Afspraak aanvragen
+                        </button>
+
+                        <p id="appointment-feedback"
+                           class="form-feedback"
+                           role="status"></p>
+
+                        <p class="form-note">
+                            Dit is een demonstratieformulier.
+                            Er wordt nog geen echte afspraak geboekt.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="under-bar">
+
+            <div>
+                <h3>THE URBAN BARBER</h3>
+                <p>Jouw stijl. Ons vakmanschap.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="diensten.html">Diensten</a>
+                <a href="barbers.html">Ons team</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p>&copy; 2026 The Urban Barber</p>
+
+        </footer>
+
+    </div>
+
+    <script>
+        const appointmentForm =
+            document.getElementById("appointment-form");
+
+        const dateInput = document.getElementById("datum");
+        const timeInput = document.getElementById("tijd");
+
+        // Voorkomen dat een datum in het verleden wordt gekozen.
+        const today = new Date();
+
+        const year = today.getFullYear();
+        const month = String(today.getMonth() + 1).padStart(2, "0");
+        const day = String(today.getDate()).padStart(2, "0");
+
+        dateInput.min = `${year}-${month}-${day}`;
+
+        // Controleren van het afspraakformulier.
+        appointmentForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const selectedDate = new Date(
+                `${dateInput.value}T${timeInput.value}`
+            );
+
+            const feedback =
+                document.getElementById("appointment-feedback");
+
+            if (selectedDate <= new Date()) {
+                feedback.textContent =
+                    "Kies een datum en tijd in de toekomst.";
+                return;
+            }
+
+            feedback.textContent =
+                "Het formulier is correct ingevuld. Dit is een test; er is geen echte afspraak geboekt.";
+        });
+    </script>
+
+</body>
+</html>
