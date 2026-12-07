@@ -1118,3 +1118,313 @@ h2 {
     }
 
 }
+
+/* ========================================
+   Introductie overige pagina's
+======================================== */
+
+.page-hero {
+    background-color: var(--black);
+    color: var(--white);
+    text-align: center;
+    padding: 80px 8%;
+}
+
+.page-hero .subtitle {
+    color: var(--gold);
+}
+
+.page-hero h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.page-hero p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ========================================
+   Diensten en prijzen
+======================================== */
+
+.services-section {
+    padding: 70px 8%;
+    background-color: var(--white);
+}
+
+.services-section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--light-gray);
+    border-top: 3px solid var(--gold);
+    padding: 35px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.service-card h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.service-card .price {
+    font-size: 30px;
+    font-weight: bold;
+    color: #80651A;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+.duration {
+    display: block;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #DDDDDD;
+    font-size: 14px;
+    color: #555555;
+}
+
+.price-note {
+    text-align: center;
+    color: #555555;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+/* ========================================
+   Afspraak banner
+======================================== */
+
+.booking-banner {
+    background-color: var(--dark-gray);
+    color: var(--white);
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.booking-banner .subtitle {
+    color: var(--gold);
+}
+
+.booking-banner h2 {
+    margin-bottom: 15px;
+}
+
+.booking-banner p {
+    margin-bottom: 25px;
+}
+
+/* ========================================
+   Responsive dienstenpagina
+======================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .page-hero {
+        padding: 50px 6%;
+    }
+
+    .services-section {
+        padding: 45px 6%;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-banner {
+        padding: 45px 6%;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .service-card {
+        transition: none;
+    }
+
+    .service-card:hover {
+        transform: none;
+    }
+
+}
+
+/* ========================================
+   Meet the Barbers
+======================================== */
+
+.barbers-section {
+    padding: 70px 8%;
+    background-color: var(--white);
+}
+
+.barbers-section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.barbers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Barber kaarten */
+
+.barber-card {
+    background-color: var(--dark-gray);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 30px;
+    border-top: 3px solid var(--gold);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.barber-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Gouden schaar icoon */
+
+.barber-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 25px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    color: var(--gold);
+    font-size: 35px;
+}
+
+/* Naam en specialiteit */
+
+.barber-card h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.specialty {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* Beschrijving */
+
+.barber-description {
+    color: #CCCCCC;
+    font-size: 15px;
+    line-height: 1.8;
+    border-top: 1px solid #444444;
+    padding-top: 20px;
+}
+
+/* ========================================
+   Over het team
+======================================== */
+
+.about-team {
+    background-color: var(--light-gray);
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.about-team p {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ========================================
+   Responsive Meet the Barbers
+======================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .barbers-grid {
+        gap: 15px;
+    }
+
+    .barber-card {
+        padding: 30px 20px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .barbers-section {
+        padding: 45px 6%;
+    }
+
+    .barbers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .barber-card {
+        padding: 35px 25px;
+    }
+
+    .about-team {
+        padding: 45px 6%;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .barber-card {
+        transition: none;
+    }
+
+    .barber-card:hover {
+        transform: none;
+    }
+
+}
